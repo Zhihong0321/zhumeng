@@ -1,0 +1,646 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312" />
+<title>无标题文档</title>
+<style type="text/css">
+@import url("../../sccg.css");
+<!--
+.STYLE10 {
+	color: #000000;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE2 {
+	color: #009900;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE6 {
+	color: #0066FF;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+body {
+	background-image: url(../../images/body_bg.jpg);
+}
+.STYLE11 {
+	color: #000000;
+	font-size: 14px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE12 {
+	color: #006600;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE13 {
+	color: #006600;
+	font-size: 14px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+}
+#Layer1 {
+	position:absolute;
+	width:200px;
+	height:70px;
+	z-index:1;
+	top: 271px;
+	background-image: url(../../images/bg_2.gif);
+}
+#Layer2 {
+	position:absolute;
+	width:200px;
+	height:70px;
+	z-index:2;
+	top: 320px;
+	background-image: url(../../images/bg_2.gif);
+}
+#Layer3 {
+	position:absolute;
+	width:200px;
+	height:72px;
+	z-index:3;
+	background-image: url(../../images/bg_2.gif);
+}
+.STYLE1 {
+	color: #FF0000;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE15 {
+	color: #0066FF;
+	font-size: 14px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE16 {
+	font-size: 16px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-style: normal;
+	font-weight: normal;
+}
+.STYLE18 {color: #0000FF; font-size: 14px; font-family: Arial, Helvetica, sans-serif; }
+.STYLE20 {color: #FF0000; font-size: 14px; font-family: Arial, Helvetica, sans-serif; font-weight: bold; }
+.STYLE21 {color: #9900FF; font-size: 14px; font-family: Arial, Helvetica, sans-serif; font-weight: bold; }
+.STYLE19 {font-size: 16px}
+.STYLE23 {color: #CC0000; font-size: 14px; font-family: Arial, Helvetica, sans-serif; }
+.STYLE181 {	font-size: 16px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-style: normal;
+	font-weight: normal;
+}
+.STYLE17 {	color: #FF0000;
+	font-size: 14px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+}
+-->
+</style>
+<script type="text/javascript" src="../../iframe.js"></script>
+<script type="text/javascript">
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+</script>
+<script> 
+function ddd(obj, sType) { 
+var oDiv = document.getElementById(obj); 
+if (sType == 'show') { oDiv.style.display = 'block';} 
+if (sType == 'hide') { oDiv.style.display = 'none';} 
+} 
+</script> 
+</head>
+
+<body onLoad="MM_preloadImages('../../images/dh/jing2.jpg')">
+<table width="863" border="0">
+  <tr>
+    <td width="44"  class="STYLE11 STYLE12">&nbsp;</td>
+    <td valign="bottom"  class="STYLE13"><span class="STYLE11 STYLE12"><img src="../../images/tianshu/wulinzhizun.jpg" width="175" height="46" /></span></td>
+    <td align="right" valign="bottom"><table width="550" border="1" cellspacing="1">
+      <tr>
+        <td width="58"><table width="100%" border="0" cellspacing="1">
+            <tr>
+              <td align="center" class="STYLE16"><a href="kaiju.html">◆开局</a></td>
+            </tr>
+            <tr>
+              <td align="center" class="STYLE16"><a href="jianghuyishi.html">◆见闻</a></td>
+            </tr>
+        </table></td>
+        <td><table width="358" border="0" cellspacing="1">
+          <tr>
+            <td width="48" height="25" align="center"><a href="feihuwaizhuan.html" class="STYLE181">飞狐</a></td>
+            <td width="48" align="center"><a href="xueshanfeihu.html" class="STYLE181">雪山</a></td>
+            <td width="48" align="center"><a href="lianchengjue.html" class="STYLE181">连城</a></td>
+            <td width="48" align="center"><a href="tianlongbabu.html" class="STYLE181">天龙</a></td>
+            <td width="48" align="center"><a href="shediaoyingxiongzhuan.html" class="STYLE181">射雕</a></td>
+            <td width="48" align="center"><a href="baimaxiaoxifeng.html" class="STYLE181">白马</a></td>
+            <td width="48" align="center"><a href="ludingji.html" class="STYLE181">鹿鼎</a></td>
+          </tr>
+          <tr>
+            <td height="25" align="center"><a href="xiaoaojianghu.html" class="STYLE181">笑傲</a></td>
+            <td align="center"><a href="shujianenchoulu.html" class="STYLE181">书剑</a></td>
+            <td align="center"><a href="shendiaoxialv.html" class="STYLE181">神雕</a></td>
+            <td align="center"><a href="xiakexing.html" class="STYLE181">侠客</a></td>
+            <td align="center"><a href="yitiantulongji.html" class="STYLE181">倚天</a></td>
+            <td align="center"><a href="bixuejian.html" class="STYLE181">碧血</a></td>
+            <td align="center"><a href="yuanyangdao.html" class="STYLE181">鸳鸯</a></td>
+          </tr>
+        </table></td>
+        <td width="114"><table width="100%" border="0" cellspacing="1">
+            <tr>
+              <td align="center" class="STYLE16"><a href="huashanlunjian.html">[论剑]</a></td>
+              <td rowspan="2" align="center" class="STYLE16"><a href="仙灵岛.html">[仙灵]</a></td>
+            </tr>
+            <tr>
+              <td align="center" class="STYLE20">[至尊]</td>
+            </tr>
+        </table></td>
+      </tr>
+    </table>
+    <a href="../../KG02.html" target="KG" onMouseOver="MM_swapImage('Image787','','../../images/dh/jing2.jpg',1)" onMouseOut="MM_swapImgRestore()"></a></td>
+    <td align="center"  class="STYLE13"><a href="../../KG02.html" target="KG" onMouseOver="MM_swapImage('Image787','','../../images/dh/jing2.jpg',1)" onMouseOut="MM_swapImgRestore()"><img src="../../images/dh/jing1.jpg" name="Image787" width="60" height="70" border="0" id="Image787" /></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">&nbsp;</td>
+    <td colspan="3"><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" height="18" align="center" background="../../images/body_bg1.jpg" class="STYLE10">序号</td>
+        <td width="400" background="../../images/body_bg1.jpg" class="STYLE10">流程</td>
+        <td width="340" align="center" background="../../images/body_bg1.jpg" class="STYLE10">备注</td>
+      </tr>
+      <tr>
+        <td height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">一</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">小村<span class="STYLE2">（-）</span></td>
+      </tr>
+      <tr>
+        <td height="120" align="center" class="STYLE2">&nbsp;</td>
+        <td class="STYLE10"><span class="STYLE20">*集齐14书后，主角的斗转星移强化为 范围可控</span><br />
+          <br />
+          收集齐<span class="STYLE6">14本天书之后</span>，与南贤对话，<br />
+          <span class="STYLE12">（之前没对话过，则需要对话2遍）</span>剧情后获得：<br />
+          <br />
+          <span class="STYLE12">[银两]*5000</span>，<br />
+          且<span class="STYLE6">主角可选择将第一格武功洗为</span><span class="STYLE1">隐藏武功<br />
+          <br />
+选择洗武功时 可选择是否只要武器不洗武功<br />
+          </span><span class="STYLE20"><br />
+          </span><span class="STYLE1"><br />
+          </span>之后可前往武道大会参加<span class="STYLE15">&ldquo;奥林匹克大会&rdquo;（俗称15大）</span></td>
+        <td valign="middle"><table width="100%" border="0">
+          <tr>
+            <td height="25" align="center" class="STYLE10">&nbsp;</td>
+            <td height="40" class="STYLE12"><img src="../../images/01/174.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE12">银两*5000</td>
+          </tr>
+          <tr>
+            <td width="12%" height="25" align="center" class="STYLE10">拳</td>
+            <td width="48%" height="40" class="STYLE12"><span class="STYLE21">野球拳 威力:1600</span><br />
+              <span class="STYLE12">同时获得武器</span><span class="STYLE23">天璇手</span></td>
+            <td width="40%" class="STYLE12"><span class="STYLE15"><img src="../../images/01/320.png" width="60" height="60" /></span></td>
+          </tr>
+          <tr>
+            <td height="25" align="center" class="STYLE10">指</td>
+            <td><span class="STYLE15">摘星指 威力:1500 </span><br />
+              <span class="STYLE12">同时获得武器</span><span class="STYLE23">天璇手</span></td>
+            <td class="STYLE15"><img src="../../images/01/320.png" width="60" height="60" /></td>
+          </tr>
+          <tr>
+            <td height="25" align="center" class="STYLE10">剑</td>
+            <td><span class="STYLE15">揽月剑 威力:1500 </span><br />
+              <span class="STYLE12">同时获得武器</span><span class="STYLE23">揽月剑</span></td>
+            <td class="STYLE15"><img src="../../images/01/55.png" width="60" height="60" /></td>
+          </tr>
+          <tr>
+            <td height="25" align="center" class="STYLE10">刀</td>
+            <td><span class="STYLE20">逐梦刀 威力:1500</span><br />
+              <span class="STYLE12">同时获得武器</span><span class="STYLE23">割鹿刀</span></td>
+            <td class="STYLE20"><span class="STYLE15"><img src="../../images/01/56.png" width="60" height="60" /></span></td>
+            </tr>
+          <tr>
+            <td height="25" align="center" class="STYLE10">奇</td>
+            <td><span class="STYLE13">开天斧 威力:1400</span><br />
+              <span class="STYLE12">同时获得武器</span><span class="STYLE23">盘古斧</span></td>
+            <td class="STYLE13"><span class="STYLE15"><img src="../../images/01/57.png" width="60" height="60" /></span></td>
+            </tr>
+          </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">二</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">武道大会<span class="STYLE2">（传送代码25）</span></td>
+      </tr>
+      <tr>
+        <td height="120" align="center" class="STYLE10">&nbsp;</td>
+        <td width="400" class="STYLE10">与楼梯前的<span class="STYLE12">软体娃娃</span>对话，选择<span class="STYLE6">直接挑战15大</span>：<br />
+          <br />
+            <span class="STYLE12"><img src="../../images/hun/dao3.gif" width="26" height="24" /></span>vs <span class="STYLE20">十五大</span><span class="STYLE2">（可败，可重复挑战）</span><br />
+            <span class="STYLE1"><span class="STYLE19"><span class="STYLE2">战斗难度:★</span></span><span class="STYLE2">★</span></span><span class="STYLE1"><span class="STYLE19"><span class="STYLE2">★</span></span><span class="STYLE2">★</span></span><span class="STYLE1"><span class="STYLE19"><span class="STYLE2">★</span></span></span><br />
+            <br />
+15大根据主角的道德值（正邪），决定所要面对的对手<br />          
+          <br /></td>
+        <td width="340" valign="middle" class="STYLE12">*可以去天宁寺功德箱那里去调整自己的道德<br />
+          <span class="STYLE1">（捐钱最多只能捐到60道德）</span><br />
+          <span class="STYLE18">鹿鼎记支线 带韦小宝去见韦春花也可花钱提升道德</span><br />
+          <br />
+          <span class="STYLE23">*此战开始山洞MM的布阵效果会强化成可移动四格</span><span class="STYLE10"><br />
+          </span></td>
+      </tr>
+      
+      <tr>
+        <td height="80" rowspan="2" align="center" bgcolor="#DDEEFF" class="STYLE13">道德<br />
+          1-29</td>
+        <td height="40" bgcolor="#DDEEFF" class="STYLE13">【挑战15正】：</td>
+        <td rowspan="2" valign="middle" class="STYLE2"><span class="STYLE21">*名字后面的数字为角色的排序轻功</span><span class="STYLE1"><br />
+          <br />
+          *扫地带有100武常、张三丰60武常、萧半和50武常</span><br />
+          <span class="STYLE12">若鸳鸯刀流程选了邪线分支萧半和有200武常</span><br />
+          <br />
+          <span class="STYLE23">天龙邪线的萧峰排序轻功310<br />
+          </span><span class="STYLE21"><br />          
+          不同轻功的先手轻功需求：</span><span class="STYLE12"><br />
+          </span>
+          <table width="100%" border="0">
+            <tr class="STYLE1">
+              <td height="30" colspan="3" align="center" valign="middle" bgcolor="#FEEDE2" class="STYLE13">15正先手需求轻功<span class="STYLE18">（比NPC高1点）</span></td>
+              </tr>
+            <tr>
+              <td width="26%" height="30" align="center" valign="middle" bgcolor="#FCF7E4" class="STYLE15">飞天神行</td>
+              <td width="36%" align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE6">天正302+</td>
+              <td width="38%" align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE23">天邪309+</td>
+            </tr>
+            <tr>
+              <td height="30" align="center" valign="middle" bgcolor="#FCF7E4" class="STYLE15">瞬息千里</td>
+              <td align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE6">天正302~309</td>
+              <td align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE23">天邪309~311</td>
+            </tr>
+            <tr>
+              <td height="30" align="center" valign="middle" bgcolor="#FCF7E4" class="STYLE15">其他轻功</td>
+              <td align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE6">天正309~335</td>
+              <td align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE23">天邪311~335</td>
+            </tr>
+            <tr>
+              <td height="45" colspan="3" align="left" valign="middle" class="STYLE12">*最低要求的轻功，只是小概率先手<br />                
+                *大概率稳定先手优先参考最高的轻功需求数值</td>
+              </tr>
+          </table>
+          <br /></td>
+      </tr>
+      <tr>
+        <td class="STYLE10"><table width="100%" border="0" cellspacing="1" cellpadding="0">
+          <tr>
+            <td align="center"><img src="../../images/02/114.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/169.png" width="80" height="79" /></td>
+            <td align="center"><img src="../../images/02/310.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/5.png" width="80" height="81" /></td>
+          </tr>
+          <tr class="STYLE1">
+            <td height="30" align="center" bgcolor="#FDF9F6">扫地僧429</td>
+            <td align="center" bgcolor="#FDF9F6">空见340</td>
+            <td align="center" bgcolor="#FDF9F6">林朝英334</td>
+            <td align="center" bgcolor="#FDF9F6">张三丰301</td>
+          </tr>
+          <tr>
+            <td align="center"><img src="../../images/02/149.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/50.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/363.png" width="80" height="79" /></td>
+            <td align="center"><img src="../../images/02/360.png" width="80" height="79" /></td>
+          </tr>
+          <tr>
+            <td height="40" align="center" bgcolor="#FDF9F6" class="STYLE1">方证308</td>
+            <td align="center" bgcolor="#FDF9F6">萧峰<br />
+              正260 <span class="STYLE1">邪310</span></td>
+            <td align="center" bgcolor="#FDF9F6">胡一刀229 <br />
+              飞邪259</td>
+            <td align="center" bgcolor="#FDF9F6">陈近南239</td>
+          </tr>
+          <tr>
+            <td align="center"><img src="../../images/02/189.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/129.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/64.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/69.png" width="80" height="81" /></td>
+          </tr>
+          <tr>
+            <td height="30" align="center" bgcolor="#FDF9F6">萧半和241</td>
+            <td align="center" bgcolor="#FDF9F6">王重阳209</td>
+            <td align="center" bgcolor="#FDF9F6">周伯通208</td>
+            <td align="center" bgcolor="#FDF9F6">洪七公195</td>
+          </tr>
+          <tr>
+            <td align="center">&nbsp;</td>
+            <td align="center"><img src="../../images/02/65.png" width="80" height="79" /></td>
+            <td align="center"><img src="../../images/02/70.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/68.png" width="80" height="81" /></td>
+          </tr>
+          <tr>
+            <td height="30" align="center" bgcolor="#FDF9F6">&nbsp;</td>
+            <td align="center" bgcolor="#FDF9F6">一灯</td>
+            <td align="center" bgcolor="#FDF9F6">玄慈191</td>
+            <td align="center" bgcolor="#FDF9F6">丘处机</td>
+          </tr>
+        </table></td>
+      </tr>
+      <tr>
+        <td height="100" rowspan="2" align="center" bgcolor="#FFFFE1" class="STYLE15">道德<br />
+          30-69</td>
+        <td height="40" bgcolor="#FFFFE1" class="STYLE10"><span class="STYLE15">【挑战15中】：</span></td>
+        <td rowspan="2" valign="middle" class="STYLE12"><p><span class="STYLE1"><span class="STYLE21">*名字后面的数字为角色的排序轻功</span><br />
+          <br />
+        </span><span class="STYLE6"><br />
+              <br />
+              </span>童姥吸满内力排序轻功301，<br />
+            没吸到内力则排序轻功为<span class="STYLE6">273<br />
+            <br />
+没触发凌波战的无崖子轻功排序370<br />
+（无崖子吸到内力后内力上限会降低）<br />
+<br />
+谢逊倚天邪激活了屠龙刀支线强化版轻功298<br />
+          </span></p>
+          <table width="100%" border="0">
+            <tr class="STYLE1">
+              <td height="30" colspan="2" align="center" valign="middle" bgcolor="#FEEDE2" class="STYLE13"><span class="STYLE15">15中先手需求轻功</span><span class="STYLE18">（比NPC高1点）</span></td>
+            </tr>
+            <tr>
+              <td width="26%" height="30" align="center" valign="middle" bgcolor="#FCF7E4" class="STYLE15">飞天神行</td>
+              <td width="36%" align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE6">327+</td>
+              </tr>
+            <tr>
+              <td height="30" align="center" valign="middle" bgcolor="#FCF7E4" class="STYLE15">瞬息千里</td>
+              <td align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE6">327~351</td>
+              </tr>
+            <tr>
+              <td height="30" align="center" valign="middle" bgcolor="#FCF7E4" class="STYLE15">其他轻功</td>
+              <td align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE6">351+</td>
+              </tr>
+            <tr>
+              <td height="45" colspan="2" align="left" valign="middle" class="STYLE12">*最低要求的轻功，只是小概率先手<br />
+                *大概率稳定先手优先参考最高的轻功需求数值</td>
+              </tr>
+          </table>
+          <p><br />
+            <br />
+  <br />
+          </p></td>
+      </tr>
+      <tr>
+        <td class="STYLE10"><table width="100%" border="0" cellspacing="1" cellpadding="0">
+          <tr>
+            <td align="center"><img src="../../images/02/140.png" width="80" height="79" /></td>
+            <td align="center"><img src="../../images/02/365.png" width="80" height="79" /></td>
+            <td align="center"><img src="../../images/02/346.png" width="81" height="81" /></td>
+            <td align="center"><img src="../../images/02/22.png" width="80" height="81" /></td>
+          </tr>
+          <tr class="STYLE1">
+            <td height="30" align="center">风清扬309</td>
+            <td align="center">飞天狐狸309</td>
+            <td align="center" class="STYLE10">黄裳422</td>
+            <td align="center">左冷禅350</td>
+          </tr>
+          <tr>
+            <td align="center"><img src="../../images/02/116.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/13.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/117.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/112.png" width="80" height="81" /></td>
+          </tr>
+          <tr>
+            <td height="40" align="center" class="STYLE1">无崖子326</td>
+            <td height="40" align="center" class="STYLE1">谢逊<br />
+              正268 邪298<br /></td>
+            <td align="center"><span class="STYLE1">天山童姥301*</span></td>
+            <td align="center"><span class="STYLE1">萧远山271</span></td>
+          </tr>
+          <tr>
+            <td align="center"><img src="../../images/02/57.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/26.png" width="80" height="81" /></td>
+            <td align="center">&nbsp;</td>
+            <td align="center"><img src="../../images/02/118.png" width="80" height="81" /></td>
+          </tr>
+          <tr>
+            <td height="30" align="center" class="STYLE1">黄药师235</td>
+            <td align="center" class="STYLE1">任我行226</td>
+            <td align="center">&nbsp;</td>
+            <td align="center"><span class="STYLE1">李秋水183</span></td>
+          </tr>
+          <tr>
+            <td align="center"><img src="../../images/02/39.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/40.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/103.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/6.png" width="80" height="81" /></td>
+          </tr>
+          <tr>
+            <td height="30" align="center">龙岛主189</td>
+            <td align="center">木岛主189</td>
+            <td align="center">鸠摩智172</td>
+            <td align="center">灭绝190</td>
+          </tr>
+        </table></td>
+      </tr>
+      <tr>
+        <td height="80" rowspan="2" align="center" bgcolor="#FFECEC" class="STYLE21">道德<br />
+          70-120</td>
+        <td height="40" valign="middle" bgcolor="#FFECEC" class="STYLE10"><span class="STYLE21">【挑战16邪】：</span></td>
+        <td rowspan="2" valign="middle" class="STYLE12"><p><span class="STYLE1"><span class="STYLE21">*名字后面的数字为角色的排序轻功</span></span><span class="STYLE6"><br />
+          <br />
+          <br />
+<br />
+<span class="STYLE17">注意洪安通的天赋，吃回血药会变成扣血</span><br />
+<br />
+        </span></p>
+          <table width="100%" border="0">
+            <tr class="STYLE1">
+              <td height="30" colspan="3" align="center" valign="middle" bgcolor="#FEEDE2" class="STYLE13"><span class="STYLE20">16邪先手需求轻功</span><span class="STYLE18">（比NPC高1点）</span></td>
+            </tr>
+            <tr>
+              <td width="26%" height="30" align="center" valign="middle" bgcolor="#FCF7E4" class="STYLE15">飞天神行</td>
+              <td width="36%" align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE6"> 神正 313+</td>
+              <td width="36%" align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE23">神邪 293+</td>
+            </tr>
+            <tr>
+              <td height="30" align="center" valign="middle" bgcolor="#FCF7E4" class="STYLE15">瞬息千里</td>
+              <td align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE6">神正 313~335</td>
+              <td align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE23">神邪 293~313</td>
+            </tr>
+            <tr>
+              <td height="30" align="center" valign="middle" bgcolor="#FCF7E4" class="STYLE15">其他轻功</td>
+              <td align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE6">神正 335~357</td>
+              <td align="center" valign="middle" bgcolor="#FDF9F6" class="STYLE23">神邪 313~335</td>
+            </tr>
+            <tr>
+              <td height="45" colspan="3" align="left" valign="middle" class="STYLE12">*最低要求的轻功，只是小概率先手<br />
+                *大概率稳定先手优先参考最高的轻功需求数值</td>
+            </tr>
+          </table>
+          <p><span class="STYLE6">  <br />
+          </span></p></td>
+      </tr>
+      <tr>
+        <td height="15" class="STYLE10"><table width="100%" border="0" cellspacing="1" cellpadding="0">
+          <tr>
+            <td align="center"><img src="../../images/02/19.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/27.png" width="80" height="79" /></td>
+            <td align="center"><img src="../../images/02/62.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/46.png" width="80" height="81" /></td>
+          </tr>
+          <tr class="STYLE1">
+            <td align="center">岳不群356</td>
+            <td align="center">东方不败356</td>
+            <td height="40" align="center">金轮法王<br />
+              <strong>正335</strong> <span class="STYLE6">邪205</span><br /></td>
+            <td align="center" class="STYLE1">丁春秋334</td>
+          </tr>
+          <tr>
+            <td align="center"><img src="../../images/02/113.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/71.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/309.png" width="80" height="79" /></td>
+            <td align="center"><img src="../../images/02/308.png" width="80" height="79" /></td>
+          </tr>
+          <tr>
+            <td align="center" class="STYLE1"><p class="STYLE1">慕容博312</p></td>
+            <td align="center" class="STYLE10">洪安通292</td>
+            <td align="center" class="STYLE10">鹤笔翁292</td>
+            <td height="30" align="center" class="STYLE10">鹿杖客291</td>
+          </tr>
+          <tr>
+            <td align="center"><img src="../../images/02/345.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/60.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/67.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/316.png" width="80" height="81" /></td>
+          </tr>
+          <tr>
+            <td height="30" align="center">戚长发290</td>
+            <td align="center">欧阳锋269</td>
+            <td align="center" class="STYLE10">裘千仞225</td>
+            <td align="center">鳌拜</td>
+          </tr>
+          <tr>
+            <td align="center"><img src="../../images/02/323.png" width="80" height="79" /></td>
+            <td align="center"><img src="../../images/02/324.png" width="80" height="79" /></td>
+            <td align="center"><img src="../../images/02/325.png" width="80" height="79" /></td>
+            <td align="center">&nbsp;</td>
+          </tr>
+          <tr>
+            <td height="30" align="center">方东白</td>
+            <td align="center">阿二</td>
+            <td align="center">阿三</td>
+            <td align="center">&nbsp;</td>
+          </tr>
+          <tr>
+            <td align="center">&nbsp;</td>
+            <td align="center">&nbsp;</td>
+            <td align="center"><img src="../../images/02/332.png" width="80" height="81" /></td>
+            <td align="center"><img src="../../images/02/321.png" width="80" height="81" /></td>
+          </tr>
+          <tr>
+            <td height="30" align="center">&nbsp;</td>
+            <td align="center">&nbsp;</td>
+            <td align="center">裘千尺(神邪)</td>
+            <td align="center">公孙止(神正)</td>
+          </tr>
+        </table></td>
+      </tr>
+      
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      
+      <tr>
+        <td width="55" height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">三</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">武道大会<span class="STYLE2">（传送代码25）</span></td>
+      </tr>
+      <tr>
+        <td height="80" align="center" class="STYLE2">1</td>
+        <td width="400" class="STYLE10">击败15大后，再次与软体娃娃对话，触发战斗：<br />
+          <br />          
+          <span class="STYLE20"><span class="STYLE12"><img src="../../images/hun/dao3.gif" width="26" height="24" /></span>vs 扫地僧+东方不败+张三丰+黄裳<br />
+          </span>
+          <table width="100%" border="0" cellspacing="1" cellpadding="0">
+            <tr>
+              <td align="center"><img src="../../images/02/114.png" width="80" height="79" /></td>
+              <td align="center"><img src="../../images/02/27.png" width="80" height="79" /></td>
+              <td align="center"><img src="../../images/02/5.png" width="80" height="80" /></td>
+              <td align="center"><img src="../../images/02/346.png" width="81" height="81" /></td>
+              </tr>
+            <tr class="STYLE1">
+              <td align="center">扫地僧429</td>
+              <td align="center">东方不败356</td>
+              <td align="center">张三丰301</td>
+              <td align="center">黄裳422</td>
+              </tr>
+          </table>
+          <span class="STYLE20">          <br />
+          </span><span class="STYLE12">（可败，不可重复挑战）<br />
+            <span class="STYLE1"><span class="STYLE19"><span class="STYLE2">战斗难度:★</span></span><span class="STYLE2">★</span><span class="STYLE19"><span class="STYLE2">★</span></span><span class="STYLE2">★</span></span><span class="STYLE2">★</span><br />
+            <br />
+          胜后，</span><span class="STYLE23">主角获得&ldquo;武林至尊&rdquo;称号</span></td>
+        <td width="340" valign="middle" class="STYLE6"><strong><span class="STYLE21">*名字后面的数字为角色的排序轻功</span><br />
+          <br />
+          武林至尊：</strong><br />
+          <span class="STYLE1">连击率提升40%，且斗转星移反击几率发动连击</span><br />
+          逆转乾坤发动几率提升5%<br />
+          集气速度+6，时序增加1点怒气<br />
+          <span class="STYLE12">风林/六如特效之如山进化成真.不动如山 可无视破绽</span><br />
+          <span class="STYLE18">风林/六如特效之如林进化成真.其徐如林 +5集气 （上限提高到30） <br />
+          </span><span class="STYLE23">获得刺目抗性，被刺目不会miss，但造成伤害降低<br />
+          （造成35%伤害与50%杀气）</span><span class="STYLE18"><br />
+          <br />
+          <br />
+          </span><span class="STYLE20">获得武林至尊后，可以在角色AI设定面板，设定开场自动运功的内功和轻功</span></td>
+      </tr>
+      <tr>
+        <td align="center" class="STYLE2">2</td>
+        <td height="120" class="STYLE10">与四神战斗后（无论输赢），主角被传送到密室里面，<br />
+          将<span class="STYLE6">十四天书</span>摆放好（可让旁边的NPC帮你摆好13本），<br />
+          再开启宝箱，获得<span class="STYLE2">[神杖]</span><br />
+          <br />
+          剧情之后，得知需要去<span class="STYLE15">东海仙灵岛</span>去接受宿命的挑战</td>
+        <td valign="middle" class="STYLE10"><table width="100%" border="0">
+          <tr>
+            <td width="65"><img src="../../images/01/205.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE1"><strong>神杖</strong></span><span class="STYLE2">[武林盟主的标志]</span></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" >&nbsp;</td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" >&nbsp;</td>
+  </tr>
+  <tr>
+    <td colspan="4">&nbsp;</td>
+  </tr>
+</table>
+<br />
+<br />
+</body>
+</html>

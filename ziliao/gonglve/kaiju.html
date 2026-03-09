@@ -1,0 +1,861 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312" />
+<title>无标题文档</title>
+<style type="text/css">
+@import url("../../sccg.css");
+<!--
+.STYLE1 {
+	color: #FF0000;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE10 {
+	color: #000000;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE2 {
+	color: #009900;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE4 {
+	color: #FF6600;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE6 {
+	color: #0066FF;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+body {
+	background-image: url(../../images/body_bg.jpg);
+}
+.STYLE11 {
+	color: #000000;
+	font-size: 14px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE12 {
+	color: #006600;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE13 {
+	color: #006600;
+	font-size: 14px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+}
+#Layer1 {
+	position:absolute;
+	width:200px;
+	height:70px;
+	z-index:1;
+	top: 271px;
+	background-image: url(../../images/bg_2.gif);
+}
+#Layer2 {
+	position:absolute;
+	width:200px;
+	height:70px;
+	z-index:2;
+	top: 320px;
+	background-image: url(../../images/bg_2.gif);
+}
+#Layer3 {
+	position:absolute;
+	width:200px;
+	height:72px;
+	z-index:3;
+	background-image: url(../../images/bg_2.gif);
+}
+#Layer5 {
+	position:absolute;
+	width:503px;
+	height:338px;
+	z-index:2;
+	left: 60px;
+	top: 750px;
+	background-image: url(../../images/body_bg.jpg);
+}
+.STYLE14 {
+	font-size: 16px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-style: normal;
+	font-weight: normal;
+}
+.STYLE15 {
+	color: #993300;
+	font-size: 14px;
+}
+.STYLE17 {color: #0066FF; font-size: 14px; font-family: Arial, Helvetica, sans-serif; font-weight: bold; }
+.STYLE19 {color: #990033; font-size: 14px; font-family: Arial, Helvetica, sans-serif; font-weight: bold; }
+.STYLE20 {color: #FF0000; font-size: 14px; font-family: Arial, Helvetica, sans-serif; font-weight: bold; }
+.STYLE18 {	font-size: 16px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-style: normal;
+	font-weight: normal;
+}
+.STYLE201 {color: #993300; font-size: 14px; font-family: Arial, Helvetica, sans-serif; }
+.STYLE115 {color: #666666; font-size: 13px; font-family: Arial, Helvetica, sans-serif; }
+.STYLE191 {	color: #FF0000;
+	font-size: 14px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE8 {	color: #CC0000;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE151 {	color: #006600;
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.STYLE23 {color: #993300; font-size: 14px; font-family: Arial, Helvetica, sans-serif; }
+-->
+</style>
+<script type="text/javascript" src="../../iframe.js"></script>
+<script type="text/javascript">
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+</script>
+<script> 
+function ddd(obj, sType) { 
+var oDiv = document.getElementById(obj); 
+if (sType == 'show') { oDiv.style.display = 'block';} 
+if (sType == 'hide') { oDiv.style.display = 'none';} 
+} 
+</script> 
+</head>
+
+<body onLoad="MM_preloadImages('../../images/dh/jing2.jpg')">
+<table width="863" border="0">
+  <tr>
+    <td width="44"  class="STYLE11 STYLE12">&nbsp;</td>
+    <td valign="bottom"  class="STYLE13"><span class="STYLE11 STYLE12"><img src="../../images/tianshu/kaijusougua.jpg" width="175" height="46" /></span></td>
+    <td align="right" valign="bottom"><table width="550" border="1" cellspacing="1">
+      <tr>
+        <td width="58"><table width="100%" border="0" cellspacing="1">
+          <tr>
+            <td align="center" class="STYLE20">◆开局</td>
+          </tr>
+          <tr>
+            <td align="center" class="STYLE14"><a href="jianghuyishi.html">◆见闻</a></td>
+          </tr>
+        </table></td>
+        <td><table width="358" border="0" cellspacing="1">
+          <tr>
+            <td width="48" height="25" align="center"><a href="feihuwaizhuan.html" class="STYLE18">飞狐</a></td>
+            <td width="48" align="center"><a href="xueshanfeihu.html" class="STYLE18">雪山</a></td>
+            <td width="48" align="center"><a href="lianchengjue.html" class="STYLE18">连城</a></td>
+            <td width="48" align="center"><a href="tianlongbabu.html" class="STYLE18">天龙</a></td>
+            <td width="48" align="center"><a href="shediaoyingxiongzhuan.html" class="STYLE18">射雕</a></td>
+            <td width="48" align="center"><a href="baimaxiaoxifeng.html" class="STYLE18">白马</a></td>
+            <td width="48" align="center"><a href="ludingji.html" class="STYLE18">鹿鼎</a></td>
+          </tr>
+          <tr>
+            <td height="25" align="center"><a href="xiaoaojianghu.html" class="STYLE18">笑傲</a></td>
+            <td align="center"><a href="shujianenchoulu.html" class="STYLE18">书剑</a></td>
+            <td align="center"><a href="shendiaoxialv.html" class="STYLE18">神雕</a></td>
+            <td align="center"><a href="xiakexing.html" class="STYLE18">侠客</a></td>
+            <td align="center"><a href="yitiantulongji.html" class="STYLE18">倚天</a></td>
+            <td align="center"><a href="bixuejian.html" class="STYLE18">碧血</a></td>
+            <td align="center"><a href="yuanyangdao.html" class="STYLE18">鸳鸯</a></td>
+          </tr>
+        </table></td>
+        <td width="114"><table width="100%" border="0" cellspacing="1">
+          <tr>
+            <td align="center" class="STYLE14"><a href="huashanlunjian.html">[论剑]</a></td>
+            <td rowspan="2" align="center" class="STYLE14"><a href="仙灵岛.html">[仙灵]</a></td>
+          </tr>
+          <tr>
+            <td align="center" class="STYLE14"><a href="wulinzhizun.html">[至尊]</a></td>
+            </tr>
+        </table></td>
+      </tr>
+    </table></td>
+    <td align="center"  class="STYLE13"><a href="../../KG02.html" target="KG" onMouseOver="MM_swapImage('Image787','','../../images/dh/jing2.jpg',1)" onMouseOut="MM_swapImgRestore()"><img src="../../images/dh/jing1.jpg" name="Image787" width="60" height="70" border="0" id="Image787" /></a></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">&nbsp;</td>
+    <td colspan="3"><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" height="18" align="center" background="../../images/body_bg1.jpg" class="STYLE10">序号</td>
+        <td width="400" background="../../images/body_bg1.jpg" class="STYLE10">流程</td>
+        <td width="340" align="center" background="../../images/body_bg1.jpg" class="STYLE10">奖励</td>
+      </tr>
+      <tr>
+        <td height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">一</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">小村<span class="STYLE2">（-）</span></td>
+      </tr>
+      <tr>
+        <td height="300" align="center" class="STYLE10">1</td>
+        <td class="STYLE10"><p>开场剧情后，获得<span class="STYLE2">[银两]*3000</span><span class="STYLE6">+</span><span class="STYLE2">[介绍信]<br />
+          </span><span class="STYLE23">若是本身装备武器或防具的畅想主角，还会获得身上的装备</span><span class="STYLE2"><br />
+            <br />
+            </span><span class="STYLE10">调查主角房间脸盆，可以洗脸，恢复满状态<br />
+          洗脸时偶尔会触发洗脸事件，可以随机获得一些药品或稀有道具</span><span class="STYLE12">（出现的道具品质会根据所获得的天书数量提高）</span></p>
+          <p>&nbsp;</p></td>
+        <td valign="middle"><table width="100%" border="0">
+          
+          <tr>
+            <td width="65"><img src="../../images/01/174.png" width="65" height="65" /></td>
+            <td class="STYLE6"><span class="STYLE12">银两*3000</span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/234.png" width="65" height="65" /></td>
+            <td class="STYLE6"><span class="STYLE12">介绍信</span><span class="STYLE2">[剧情道具] </span></td>
+          </tr>
+          
+          
+        </table></td>
+      </tr>
+      <tr>
+        <td height="50" align="center" class="STYLE10">2</td>
+        <td class="STYLE10">与右边房间北丑对话，再对其使用<span class="STYLE12">[银两]</span>，获得<span class="STYLE2">[铁铲]</span></td>
+        <td valign="middle"><table width="100%" border="0">
+          <tr>
+            <td width="65"><img src="../../images/01/174.png" width="65" height="65" /></td>
+            <td class="STYLE6"><span class="STYLE1">银两 -5</span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/195.png" width="65" height="65" /></td>
+            <td class="STYLE6"><span class="STYLE12">铁铲</span><span class="STYLE2">[剧情道具]</span></td>
+          </tr>
+          
+        </table></td>
+      </tr>
+      
+    </table></td>
+  </tr>
+  
+  <tr>
+    <td height="24">&nbsp;</td>
+    <td height="24" colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      
+      <tr>
+        <td width="55" height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">二</td>
+        <td width="740" colspan="2" background="../../images/body_bg2.jpg" class="STYLE11"><span class="STYLE2">送信-身上有介绍信的话大部分地图场景都是不开放的，需要送完信之后才能继续进行剧情</span></td>
+      </tr>
+      
+    </table>    </td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" rowspan="2" align="center" class="STYLE2">快捷<br />
+          送信<br /></td>
+        <td height="20" colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">小村<span class="STYLE2">（-）</span></td>
+      </tr>
+      <tr>
+        <td width="400" height="50" class="STYLE10"><p>身上带有<span class="STYLE2">[介绍信]</span>时，与中间门口的迷之少女对话，<br />
+          可选择初级秘笈之一：<span class="STYLE4"><br />
+            剑法-【松风剑法】、<br />
+            拳法-【罗汉拳】、<br />
+            奇门-【杨家枪法】、<br />
+            刀法-【柴刀十八路】、<br />
+            指法-【铁指诀】</span><br />
+        </p>
+          <p>选择秘笈后，失去介绍信<span class="STYLE12"><br />
+          </span></p></td>
+        <td width="340" valign="middle"><table width="100%" border="0">
+          <tr>
+            <td width="65"><img src="../../images/01/134.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE1">松风剑法</span><span class="STYLE2">[剑法秘笈] </span>五选一</td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/112.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE1">罗汉拳</span><span class="STYLE2">[拳掌秘笈] </span>五选一<br />
+              <span class="STYLE20">（不建议选，开局搜刮能搜到一本）</span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/186.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE1">杨家枪法</span><span class="STYLE2">[奇门秘笈] </span>五选一</td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/166.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE1">柴刀十八路</span><span class="STYLE2">[刀法秘笈] </span>五选一</td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/255.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE1">铁指诀</span><span class="STYLE2">[指法秘笈] </span>五选一</td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      
+      <tr>
+        <td width="55" rowspan="2" align="center" class="STYLE2">分支1</td>
+        <td height="20" colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">青城派<span class="STYLE2">（传送代码36）</span></td>
+      </tr>
+      <tr>
+        <td width="400" height="50" class="STYLE10">对着余沧海使用<span class="STYLE2">[介绍信]</span>，获得<span class="STYLE4">【松风剑法】</span></td>
+        <td width="340" valign="middle"><table width="100%" border="0">
+          
+          <tr>
+            <td width="65"><img src="../../images/01/134.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE1">松风剑法</span><span class="STYLE2">[剑法秘笈] </span></td>
+          </tr>
+          
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" rowspan="2" align="center" class="STYLE2">分支2</td>
+        <td height="20" colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">少林寺<span class="STYLE2">（传送代码93）</span></td>
+      </tr>
+      <tr>
+        <td width="400" height="50" class="STYLE10">对着玄慈使用<span class="STYLE2">[介绍信]</span>，获得<span class="STYLE4">【罗汉拳】</span></td>
+        <td width="340" valign="middle"><table width="100%" border="0">
+            <tr>
+              <td width="65"><img src="../../images/01/112.png" width="65" height="65" border="0"/></td>
+              <td class="STYLE6"><span class="STYLE1">罗汉拳</span><span class="STYLE2">[拳掌秘笈] </span></td>
+            </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" rowspan="2" align="center" class="STYLE2">分支3</td>
+        <td height="20" colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">重阳宫<span class="STYLE2">（传送代码19）</span></td>
+      </tr>
+      <tr>
+        <td width="400" height="50" class="STYLE10">对着丘处机使用<span class="STYLE2">[介绍信]</span>，获得<span class="STYLE4">【杨家枪法】</span></td>
+        <td width="340" valign="middle"><table width="100%" border="0">
+            <tr>
+              <td width="65"><img src="../../images/01/186.png" width="65" height="65" border="0"/></td>
+              <td class="STYLE6"><span class="STYLE1">杨家枪法</span><span class="STYLE2">[奇门秘笈] </span></td>
+            </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" rowspan="2" align="center" class="STYLE2">分支4</td>
+        <td height="20" colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">黎山洞<span class="STYLE2">（传送代码101）</span></td>
+      </tr>
+      <tr>
+        <td width="400" height="50" class="STYLE10">对着黎老汉使用<span class="STYLE2">[介绍信]</span>，获得<span class="STYLE4">【柴刀十八路】</span></td>
+        <td width="340" valign="middle"><table width="100%" border="0">
+            <tr>
+              <td width="65"><img src="../../images/01/166.png" width="65" height="65" border="0"/></td>
+              <td class="STYLE6"><span class="STYLE1">柴刀十八路</span><span class="STYLE2">[刀法秘笈] </span></td>
+            </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      
+      <tr>
+        <td width="55" height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">三</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">小村<span class="STYLE2">（在大地图上按H健就可以快速回到小村）</span></td>
+      </tr>
+      
+      <tr>
+        <td height="85" align="center" class="STYLE10">1</td>
+        <td width="400" class="STYLE10">送完介绍信后，与<span class="STYLE6">迷之少女</span>对话，可选择是否开局搜刮<br />
+          <span class="STYLE1"><br />
+          </span><br />
+          <span class="STYLE6">1、『搜刮』 搜刮各场景的物资，获得初始资源<br />
+</span><span class="STYLE151">（不包含减道德的箱子与暂时无法进入场景的箱子）</span><br />
+          2、『放弃』 放弃开局搜刮<br />
+          <br />
+          <br /></td>
+        <td width="340" valign="middle" class="STYLE12"><table width="100%" border="0">
+          <tr>
+            <td>&nbsp;</td>
+            <td class="STYLE6">搜刮获得的秘笈</td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/107.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE1">美女拳法</span><span class="STYLE2">[拳掌秘笈] </span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/112.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE1">罗汉拳</span><span class="STYLE2">[拳掌秘笈] </span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/254.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE1">天竺佛指</span><span class="STYLE2">[指法秘笈] </span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/253.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE1">夺魄指法</span><span class="STYLE2">[指法秘笈] </span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/141.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE1">金乌刀法</span><span class="STYLE2">[刀法秘笈] </span></td>
+          </tr>
+          <tr>
+            <td width="65"><img src="../../images/01/220.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE1">食神秘籍</span><span class="STYLE2">[食谱秘笈] </span></td>
+          </tr>
+        </table></td>
+      </tr>
+      <tr>
+        <td height="60" align="center" class="STYLE10">2</td>
+        <td class="STYLE10">搜刮之后再与迷之少女对话，可开启<span class="STYLE6">挑战模式</span></td>
+        <td valign="middle" class="STYLE12">挑战模式：可以挑战之前经历过的BOSS<br />
+          <span class="STYLE6">（需完成对应的天书）</span></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">-</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">小村功能说明<span class="STYLE2">（在大地图上按H健就可以快速回到小村）</span></td>
+      </tr>
+      <tr>
+        <td height="85" align="center" class="STYLE13">双儿</td>
+        <td width="400" class="STYLE10"><p>与主角房间里的双儿对话，可选择：<br />
+          <br />
+          <span class="STYLE13">【木桩练功】</span><span class="STYLE12">可挑战木桩获得大量经验迅速升级</span><br />
+          <br />
+          <span class="STYLE17">【秘笈修炼】</span><span class="STYLE6">可将武功秘笈直接修炼到满级</span><br />
+          <br />          
+          <span class="STYLE19">【特别功能.武功特训】</span><span class="STYLE15">:可将指定角色第一格武功特训到满级</span><span class="STYLE15"><strong><br />
+            </strong></span><br />
+          <span class="STYLE12"><strong>【特别功能</strong><strong class="STYLE20">.一键吸内</strong><strong>】</strong>：</span><span class="STYLE6">可以使队伍中修炼北冥神功或者吸星大法的角色直接达到当前内力上限</span><span class="STYLE12"><br />
+            （需收集五本天书后才能使用）</span><br />
+          <br />
+          <span class="STYLE11">【特别功能.特殊服务</span><span class="STYLE14">】</span><span class="STYLE15">:可将指定角色打成残血状态</span><br />
+          </p></td>
+        <td width="340" valign="middle" class="STYLE12"><p>注：特训功能特训到满级 是没有修炼秘籍的属性的<br />
+            </p>          </td>
+      </tr>
+      <tr>
+        <td height="60" align="center" valign="middle" class="STYLE19">小村<br />
+商人</td>
+        <td class="STYLE10">小村门口处由两个商人，分别是材料商人和贩卖商人：<br />
+          <br />
+            <span class="STYLE6"><strong>【材料商人</strong>】：可以花费银两购买食材、药材（做菜酿酒制药）</span><br />
+          <br />
+          <span class="STYLE15"><strong>【贩卖商人】</strong>：可以将身上的道具出售给商人获得银两</span><br />
+          <br />
+          <br /></td>
+        <td valign="middle" class="STYLE12">初期缺少银两，可以将身上一些没用的药品和武功秘笈出售给商人换取银两</td>
+      </tr>
+      <tr>
+        <td height="60" align="center" valign="middle" class="STYLE17">灶台<br />
+          炼药炉</td>
+        <td class="STYLE10">商人身旁有一个灶台和炼药炉（3书后才能使用）<br />
+          <br />
+          <span class="STYLE17">【灶台】：可以做菜、酿酒</span><span class="STYLE4">（需食神秘笈和酒神秘笈）</span><br />
+          <br />
+          <span class="STYLE13">【炼药炉】：可以制造黑玉断续膏、九转熊蛇丸、玉灵散<br />
+          </span><span class="STYLE12">-需对应的医书 </span><span class="STYLE4">【胡青牛医书】+【子午针灸经 】</span><span class="STYLE12"><br />
+          玉灵散需医书</span><span class="STYLE4">【华佗内昭图】</span><span class="STYLE12"><br />
+          <br />
+          </span></td>
+        <td valign="middle" class="STYLE12">灶台需要收集3书才能使用</td>
+      </tr>
+      <tr>
+        <td height="60" align="center" class="STYLE13">队友</td>
+        <td class="STYLE6">队友被请离队伍，或者收人时队伍满员，队友会去小村指定位置，再次与其对话可以收其入队</td>
+        <td valign="middle" class="STYLE12">&nbsp;</td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">支线</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">小村<span class="STYLE2">-</span></td>
+      </tr>
+      <tr>
+        <td height="200" align="center" class="STYLE10"><span class="STYLE13">女主</span><br /></td>
+        <td width="400" valign="middle" class="STYLE10"><span class="STYLE20">标准模式主角</span><span class="STYLE23">带</span><span class="STYLE20">女主角</span><span class="STYLE23">第一次回小村会触发种树剧情，树上能采摘到<span class="STYLE6">大蟠桃</span><span class="STYLE151">（之后每获得一本天书能摘一颗）<br />
+            <br />
+            主角为标准主角时，特定女队友入队时可激活为女主角<br />
+            分别为：<br />
+            </span></span><span class="STYLE6">《鸳鸯刀》-萧中慧<br />
+            《白马啸西风》-李文秀<br />
+            《鹿鼎记》-沐剑屏<br />
+            《天龙八部》-木婉清<br />
+            《倚天屠龙记》-赵敏</span><span class="STYLE23"><span class="STYLE151"><br />
+            </span></span><span class="STYLE20">*只能选择激活其中一位作为女主，最先入队的才能激活 </span><span class="STYLE23"><span class="STYLE151"><br />
+            <br />
+女主角都有专属的福缘际遇和专属指令.<br />
+            </span></span></td>
+        <td width="340" valign="middle"><table width="100%" border="0">
+          <tr>
+            <td width="65"><img src="../../images/01/15.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6">大蟠桃<span class="STYLE2">[灵药] </span><span class="STYLE23">提高内力上限</span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/02/77.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE23">萧中慧</span>[队友]</td>
+          </tr>
+          <tr>
+            <td><img src="../../images/02/306.png" width="65" height="65" /></td>
+            <td class="STYLE6"><span class="STYLE23">李文秀</span>[队友]</td>
+          </tr>
+          <tr>
+            <td><img src="../../images/02/352.png" width="65" height="65" border="0" /></td>
+            <td class="STYLE6"><span class="STYLE23">沐剑屏</span>[队友]</td>
+          </tr>
+          <tr>
+            <td><img src="../../images/02/350.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE23">木婉清</span>[队友]</td>
+          </tr>
+          <tr>
+            <td><img src="../../images/02/349.png" width="65" height="65" /></td>
+            <td class="STYLE6"><span class="STYLE23">赵敏</span>[队友]</td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" >&nbsp;</td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">四</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">天宁寺<span class="STYLE2">（传送代码63）</span></td>
+      </tr>
+      <tr>
+        <td height="50" align="center" class="STYLE1">偷钱</td>
+        <td width="400" class="STYLE10">点击功德箱，<span class="STYLE6">道德≥5</span>时，可选择偷钱<br />
+          每偷一次获得<span class="STYLE12">[银两]*200</span>，<span class="STYLE1">道德-5<br />
+          <br />
+          </span><span class="STYLE12">*仁者主角，需要觉醒后才能使用功德箱</span></td>
+        <td width="340" valign="middle" class="STYLE12">如果规划路线中，
+          邪线较多，建议先偷钱将道德降为0，再去走邪线做坏事，最后再通过捐钱提高道德</td>
+      </tr>
+      <tr>
+        <td height="50" align="center" class="STYLE6">捐钱</td>
+        <td class="STYLE10">道德＜60时，对着功德箱使用[银两]，捐钱<br />
+            每捐一次，<span class="STYLE1">[银两] -500</span>，<span class="STYLE6">道德+5</span> <span class="STYLE6">(捐钱道德上限为60) </span><br />
+            <span class="STYLE1"><br />
+</span><span class="STYLE12">*仁者主角，需要觉醒后才能使用功德箱</span><br /></td>
+        <td valign="middle" class="STYLE12">如果基本不走邪线，一开始建议就将道德捐到60</td>
+      </tr>
+      
+      
+    </table></td>
+  </tr>
+  
+  
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">五</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">西部农村<span class="STYLE2">（传送代码105）</span></td>
+      </tr>
+      <tr>
+        <td height="50" align="center" class="STYLE2">分支1</td>
+        <td width="400" class="STYLE10">对着房子里的人使用<span class="STYLE2">[铁铲]</span>，选择<span class="STYLE6">是，</span>教小孩武功，之后再<br />
+          选择<span class="STYLE6">否</span>拒绝收银子</td>
+        <td width="340" valign="middle" class="STYLE12"><table width="100%" border="0">
+          <tr>
+            <td width="65" bgcolor="#E9FCFC">&nbsp;</td>
+            <td bgcolor="#E9FCFC" class="STYLE6">道德+2</td>
+          </tr>
+        </table></td>
+      </tr>
+      <tr>
+        <td height="50" align="center" class="STYLE2">分支2</td>
+        <td class="STYLE10">对着房子里的黑衣人使用<span class="STYLE2">[铁铲]</span>，选择<span class="STYLE6">否，</span>不教小孩武功</td>
+        <td valign="middle" class="STYLE12"><table width="100%" border="0">
+          <tr>
+            <td width="65" bgcolor="#E5E5E5">&nbsp;</td>
+            <td bgcolor="#E5E5E5" class="STYLE1">道德-10</td>
+          </tr>
+        </table></td>
+      </tr>
+      <tr>
+        <td height="50" align="center" class="STYLE2">分支3</td>
+        <td class="STYLE10">对着房子里的黑衣人使用<span class="STYLE2">[铁铲]</span>，选择<span class="STYLE6">是，</span>教小孩武功，之后再<br />
+选择<span class="STYLE6">是</span>收取银子</td>
+        <td valign="middle" class="STYLE12"><table width="100%" border="0">
+          <tr>
+            <td bgcolor="#E9FCFC">&nbsp;</td>
+            <td bgcolor="#E9FCFC" class="STYLE6">道德+1</td>
+          </tr>
+          <tr>
+            <td width="65"><img src="../../images/01/174.png" width="65" height="65" /></td>
+            <td class="STYLE6">银两*5</td>
+          </tr>
+          
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" >&nbsp;</td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" height="18" align="center" background="../../images/body_bg1.jpg" class="STYLE10">序号</td>
+        <td width="400" background="../../images/body_bg1.jpg" class="STYLE10">流程</td>
+        <td width="340" align="center" background="../../images/body_bg1.jpg" class="STYLE10">奖励</td>
+      </tr>
+      <tr>
+        <td height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">-</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">云岭洞<span class="STYLE2">（传送代码41）</span></td>
+      </tr>
+      <tr>
+        <td height="50" align="center" class="STYLE2">山洞MM</td>
+        <td class="STYLE10">与里面的白衣女子对话，选择：（四选一）<br />
+          <br />
+          1、『千娇百媚』 <span class="STYLE6">阿九加入</span><br />
+          <br />
+          2、『英姿飒爽』 <span class="STYLE6">穆念慈加入</span><br />
+          <br />
+          3、『纯真无邪』 <span class="STYLE6">李清露加入</span><br />
+          <br />
+          4、『野蛮女友』 <span class="STYLE6">陆无双加入</span><br />
+          <br />
+          <span class="STYLE12">*4位山洞MM都有战前布阵的天赋</span><br /></td>
+        <td valign="middle"><table width="100%" border="0">
+          <tr>
+            <td width="65"><img src="../../images/02/301.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE201">阿九</span>[队友] <span class="STYLE12">加入</span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/02/302.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE201">穆念慈</span>[队友] <span class="STYLE12">加入</span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/02/303.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE201">李清露</span>[队友] <span class="STYLE12">加入</span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/02/304.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE201">陆无双</span>[队友] <span class="STYLE12">加入</span></td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">-</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">龙门客栈、百花谷、绝情谷、嵩山派、崆峒派<span class="STYLE2">（-）</span></td>
+      </tr>
+      <tr>
+        <td height="220" align="center" class="STYLE2">食神</td>
+        <td width="400" class="STYLE10">人厨子随机在<span class="STYLE12">龙门客栈、百花谷、绝情谷、嵩山派、崆峒派</span>这<br />
+          5处出现，身上有<strong>【食神秘笈】</strong>时，到这5个地方找到人厨子与<br />
+          其对话，可收<span class="STYLE6">人厨子入队<br />
+            </span><br />
+            <span class="STYLE6">『龙门客栈』</span> <span class="STYLE12">传送代码60</span><br />
+          <span class="STYLE6">『百花谷』</span> <span class="STYLE12"> 传送代码20</span><br />
+          <span class="STYLE6">『绝情谷』</span> <span class="STYLE12">传送代码22</span><br />
+          <span class="STYLE6">『嵩山派』</span> <span class="STYLE12">传送代码27，需击败看门弟子</span><br />
+          <span class="STYLE6">『崆峒派』</span> <span class="STYLE12">传送代码34，需击败看门弟子</span><br />
+          <br />
+          <span class="STYLE2">*食神秘笈 通过搜刮功能可以获得</span><br /></td>
+        <td width="340" valign="middle"><table width="100%" border="0">
+          <tr>
+            <td width="65"><img src="../../images/02/89.png" width="65" height="65" border="0"/></td>
+            <td class="STYLE6"><span class="STYLE201">人厨子</span>[队友] <span class="STYLE12">加入</span></td>
+          </tr>
+          <tr>
+            <td height="120">&nbsp;</td>
+            <td class="STYLE6">食神秘笈 可以修炼出<br />
+              一些加血或内力上限的道具<br />
+              <br />
+              人厨子修炼 必出：<br />
+              <strong>[腊八粥]</strong>（25食材）<br />
+              <br />
+              萧中慧和黄蓉修炼必出：<br />
+              <strong>[玉笛谁家听落梅]</strong>（15食材）</td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">-</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">老祖居<span class="STYLE2">（传送代码102）</span></td>
+      </tr>
+      <tr>
+        <td height="60" align="center" class="STYLE2">酒神</td>
+        <td width="400" class="STYLE10">与祖千秋对话后，对其使用<span class="STYLE2">[翡翠杯]，</span>可邀请<span class="STYLE6">祖千秋入队</span><br />
+          <br />
+          <br />
+          <span class="STYLE6">酒神秘笈 可以修炼出一些加内力上限的道具<br />
+            <br />
+            祖千秋修炼 必出：<br />
+          <strong>[五宝花蜜酒]</strong>（25食材）</span> <br /></td>
+        <td width="340" valign="middle"><table width="100%" border="0">
+          <tr>
+            <td bgcolor="#E9FCFC">&nbsp;</td>
+            <td height="25" bgcolor="#E9FCFC" ><span class="STYLE6">道德+1</span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/22.png" width="65" height="65" border="0"/></td>
+            <td height="25" ><span class="STYLE6">梨花酒</span><span class="STYLE2">[灵药]</span> <span class="STYLE15">提高内力上限</span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/23.png" width="65" height="65" border="0"/></td>
+            <td height="25" ><span class="STYLE6">玉露酒</span><span class="STYLE2">[灵药] </span><span class="STYLE15">提高内力上限</span></td>
+          </tr>
+          <tr>
+            <td><img src="../../images/01/221.png" width="65" height="65" border="0"/></td>
+            <td height="50" ><span class="STYLE6"><span class="STYLE1">酒神秘笈</span><span class="STYLE2">[制造秘笈]</span></span></td>
+          </tr>
+          <tr>
+            <td width="65"><img src="../../images/02/88.png" width="65" height="65" /></td>
+            <td height="50" ><span class="STYLE201">祖千秋</span><span class="STYLE6">[队友] <span class="STYLE12">加入 </span></span><span class="STYLE15">战斗中可用传功指令</span> </td>
+          </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">-</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">天台山<span class="STYLE2">（传送代码100）</span></td>
+      </tr>
+      <tr>
+        <td height="80" align="center" class="STYLE10">&nbsp;</td>
+        <td width="400" class="STYLE10"><p><span class="STYLE1">在天龙八部正线剧情乔峰离开丐帮剧情之前</span><span class="STYLE6">（邪线无限制时间）</span></p>
+          <p><span class="STYLE6">道德&ge;75时</span>，与智光大师对话可获得<span class="STYLE4">【慈悲刀法】</span></p>
+          <p class="STYLE12">天正智光大师死后就无法获得了，不过天龙邪线随时都可以</p></td>
+        <td width="340" valign="middle"><table width="100%" border="0">
+            <tr>
+              <td width="65" valign="middle"><img src="../../images/01/160.png" width="65" height="65" border="0"/></td>
+              <td class="STYLE6"><p><span class="STYLE1">慈悲刀法</span><span class="STYLE2">[刀法秘笈]</span></p></td>
+            </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">-</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">冲霄洞<span class="STYLE2">（传送代码66）</span></td>
+      </tr>
+      <tr>
+        <td height="50" align="center" class="STYLE10">&nbsp;</td>
+        <td width="400" height="75" class="STYLE10"><p><span class="STYLE6"><br />
+          </span><span class="STYLE1">在天龙八部正线剧情乔峰离开丐帮剧情之前</span><span class="STYLE6">（邪线无限制时间）</span></p>
+            <p class="STYLE10">山洞里面与谭婆对话，</p>
+          <p><span class="STYLE6">&nbsp;&nbsp;◆选【不去】，获得</span><span class="STYLE4">【渔叟钓法】</span><span class="STYLE6"><br />
+                  <br />
+            &nbsp;&nbsp;◆选【出去】，再找赵钱孙对话孙可获得</span><span class="STYLE4">【修罗刀谱】<br />
+              <br />
+              </span><span class="STYLE6">&nbsp;&nbsp;◆选【不知道】，获得</span><span class="STYLE4">【去烦恼指法】</span><br />
+            <br />
+            <span class="STYLE12">天正三人死后就无法获得了，不过天龙邪线随时都可以</span></p></td>
+        <td width="340" valign="middle"><table width="100%" border="0">
+            <tr>
+              <td width="65" valign="middle"><img src="../../images/01/177.png" width="65" height="65" border="0"/></td>
+              <td class="STYLE6"><p><span class="STYLE1">渔叟钓法</span><span class="STYLE2">[奇门秘笈]</span> 三选一</p></td>
+            </tr>
+            <tr>
+              <td valign="middle"><img src="../../images/01/158.png" width="65" height="65" border="0"/></td>
+              <td class="STYLE6"><span class="STYLE1">修罗刀谱</span><span class="STYLE2">[刀法秘笈] </span>三选一</td>
+            </tr>
+            <tr>
+              <td valign="middle"><img src="../../images/01/252.png" width="65" height="65" border="0"/></td>
+              <td class="STYLE6"><span class="STYLE1">去烦恼指法</span><span class="STYLE2">[指法秘笈]</span> 三选一</td>
+            </tr>
+        </table></td>
+      </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td height="15">&nbsp;</td>
+    <td colspan="3" ><table width="100%" border="1" cellspacing="0" bordercolor="#CCCCCC" background="../../images/body_bg.jpg">
+      <tr>
+        <td width="55" height="20" align="center" background="../../images/body_bg2.jpg" class="STYLE11">-</td>
+        <td colspan="2" background="../../images/body_bg2.jpg" class="STYLE11">其他开荒队友推荐<span class="STYLE12">（无需战斗或者非常简单的战斗）</span></td>
+      </tr>
+      <tr>
+        <td height="50" align="center" class="STYLE10">&nbsp;</td>
+        <td width="400" height="75" class="STYLE10"><p><br />
+          <span class="STYLE13">连城诀：</span><span class="STYLE6">狄云</span><span class="STYLE12">（需60道德） 一般作为主力培养不乱练</span><br />
+          <span class="STYLE13">天龙八部：</span><span class="STYLE6">钟灵</span><span class="STYLE12">（需打四个神龙教徒）<br />
+           </span><span class="STYLE6">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;虚竹</span><span class="STYLE12">（需75道德）正线主力不乱练，邪可练废</span><br />
+            <span class="STYLE13">射雕英雄传：</span><span class="STYLE6">郭靖</span><span class="STYLE12">（郭靖1号可随便练废）</span><br />
+            <span class="STYLE13">神雕侠侣：</span><span class="STYLE6">小龙女</span><br />
+                <span class="STYLE13">碧血剑：</span><span class="STYLE6">温青青</span><br />
+              <br />
+        </p>          </td>
+        <td width="340" valign="middle" class="STYLE15">具体的入队方式，参见各天书流程</td>
+      </tr>
+    </table></td>
+  </tr>
+  
+  
+  <tr>
+    <td colspan="4">&nbsp;</td>
+  </tr>
+  <tr>
+    <td colspan="4">&nbsp;</td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td colspan="3">&nbsp;</td>
+  </tr>
+</table>
+<br />
+<br />
+</body>
+</html>

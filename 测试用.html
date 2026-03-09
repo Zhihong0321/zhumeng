@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>onchange</title>
+</head>
+<script type="text/javascript">
+document.getElementById('checkfruit').onclick = function(){undefined
+
+if(this.checked){undefined
+
+console.log('选中');
+
+}else{undefined
+
+console.log('未选中');
+
+}
+
+};
+</script>
+<body>
+    <div>
+        <label><input type="checkbox" id="selectAll"/>全选/全不选：</label><br /><br />
+        <label><input type="checkbox" name="checkfruit" value="冬瓜"/>冬瓜</label>
+        <label><input type="checkbox" name="checkfruit" value="南瓜"/>南瓜</label>
+        <label><input type="checkbox" name="checkfruit" value="西瓜"/>西瓜</label>
+        <label><input type="checkbox" name="checkfruit" value="北瓜"/>北瓜</label>
+    </div>
+    <p id="content"></p>
+</body>
+</html>
